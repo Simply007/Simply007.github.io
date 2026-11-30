@@ -2,7 +2,7 @@
 
 The landing page for [chrastina.dev](https://chrastina.dev/). It points visitors to:
 
-- **[ondrej.chrastina.dev](https://ondrej.chrastina.dev/)**, the main website with talks, projects and articles ([source](https://github.com/Simply007/ondrej.chrastina.dev)), shown as the featured card
+- **[ondrej.chrastina.dev](https://ondrej.chrastina.dev/)**, the main website with talks, projects and articles ([source](https://github.com/Simply007/ondrej.chrastina.dev)), shown as the featured card, with cards for its Talks, Projects and Journal sections (deep links from the indexed apex help Google find the site's pages)
 - **[dev-relations.com](https://dev-relations.com/)**, a space for developers to share knowledge and connect
 - **Project websites**: every Simply007 repo with GitHub Pages and no custom domain of its own
 
